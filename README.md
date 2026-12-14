@@ -1,4 +1,3 @@
-## Hi there 👋
  <div align="center">
 
 # Hi, Jihad Only
