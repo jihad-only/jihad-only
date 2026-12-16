@@ -1,65 +1,66 @@
- <div align="center">
+&#x20;\<div align="center">
 
 # Hi, Jihad Only
 
-### Software Engineer · Rust Backend Engineer · Aspiring AI Engineer
+### Aspiring Software Engineer · Backend Developer · Future AI/ML Engineer
 
-Building scalable software, high-performance backend systems, and exploring Machine Learning and Artificial Intelligence.
+Learning Computer Science, building software, exploring Backend Engineering, and working toward Machine Learning and Artificial Intelligence.
 
-</div>
+\</div>
 
-<br>
+\<br>
 
-<table>
-<tr>
-<td width="60%" valign="top">
+\<table>
+\<tr>
+\<td width="60%" valign="top">
 
 ## About Me
 
-I'm a Software Developer I am interesting in high-performance backend
-systems, and intelligent software**.
+I'm an aspiring Software Engineer passionate about understanding how computers work, writing efficient code, and building real-world software.
 
-Currently, I'm focusing on becoming a stronger **Software Engineer** by going deeper into **Rust, Backend Engineering, System Design, Distributed Systems, and Frontend Development**.
-Long-term, I'm expanding my knowledge of **Python, Data Science, Machine Learning, Deep Learning, and AI Engineering**.
-I enjoy learning deeply, building real-world projects, and understanding how software works under the hood.
+Currently, I'm focusing on mastering **C Programming, Computer Science Fundamentals, Data Structures & Algorithms, and Backend Development**.
 
-</td>
+My learning journey is built around understanding programming from the ground up, exploring **Linux, Computer Architecture, Operating Systems, Networking, and Database Systems**.
 
-<td width="40%" align="center" valign="middle">
+Long-term, I'm working toward becoming an **AI/ML Engineer**, expanding my knowledge of **Python, Mathematics, Data Science, Machine Learning, Deep Learning, and Artificial Intelligence**.
 
-<img src="https://i.ibb.co.com/PGnycSkK/High-Five-Ai-GIF.gif" width="100%" alt="Coding Animation" />
+I enjoy learning deeply, solving problems, building projects, and understanding how technology works under the hood.
 
-</td>
-</tr>
-</table>
+\</td>
+
+\<td width="40%" align="center" valign="middle">
+
+\<img src="[https://i.ibb.co.com/PGnycSkK/High-Five-Ai-GIF.gif](https://i.ibb.co.com/PGnycSkK/High-Five-Ai-GIF.gif)" width="100%" alt="Coding Animation" />
+
+\</td> \</tr> \</table>
 
 ---
 
 ## Tech Stack
 
 ```text
-Languages   TypeScript · JavaScript · Rust · Python
-Backend     Rust · Axum · Tokio · FastAPI
-Frontend    React · Next.js · Tailwind CSS
-Database    PostgreSQL · SQL · Redis · MongoDB
+Languages   C · Python · SQL · JavaScript
+Core CS     Data Structures · Algorithms · Computer Science
+Backend     Python · FastAPI · REST APIs
+Database    PostgreSQL · SQL · Redis
 AI / ML     NumPy · Pandas · Scikit-learn · PyTorch
-Tools       Git · GitHub Actions · Docker · Linux
+Tools       Git · GitHub · Docker · Linux 
 ```
 
 ---
 
 ## Current Focus
 
-`Rust Backend Engineering` · `Frontend Development` · `System Design` · `Distributed Systems` · `Python` · `Machine Learning` · `AI Engineering`
+`C Programming` · `Computer Science Fundamentals` · `Data Structures & Algorithms` · `Backend Development` · `Python` · `Mathematics` · `Machine Learning`
 
 ---
 
 ## Engineering Mindset
 
-<div align="center">
+\<div align="center">
 
 ```text
-learn → build → understand → improve → repeat
+learn → practice → build → understand → improve → repeat
 ```
 
-</div>
+\</div>
