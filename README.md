@@ -45,7 +45,7 @@ Languages   C · Python · SQL · JavaScript
 Backend     Python · FastAPI · REST APIs
 Database    PostgreSQL · SQL · Redis
 AI / ML     NumPy · Pandas · Scikit-learn · PyTorch
-Tools       Git · GitHub · Docker · Linux · Arch Linux
+Tools       Git · GitHub · Docker · Linux 
 ```
 
 ---
